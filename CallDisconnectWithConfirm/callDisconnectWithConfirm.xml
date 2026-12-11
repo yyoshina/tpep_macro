@@ -1,0 +1,40 @@
+<Extensions>
+  <Version>1.11</Version>
+  <Panel>
+    <Order>1</Order>
+    <PanelId>btn_call_disc</PanelId>
+    <Origin>local</Origin>
+    <Location>CallControls</Location>
+    <Icon>Disc</Icon>
+    <Color>#FC5143</Color>
+    <Name>Disconnect Call</Name>
+    <ActivityType>Custom</ActivityType>
+  </Panel>
+  <Panel>
+    <Order>2</Order>
+    <PanelId>panel_confirm_call_disc</PanelId>
+    <Location>Hidden</Location>
+    <Icon>Lightbulb</Icon>
+    <Name>Confirm Call Disconnect</Name>
+    <ActivityType>Custom</ActivityType>
+    <Page>
+      <Name>Disconnect Call?</Name>
+      <Row>
+        <Name>Row</Name>
+        <Widget>
+          <WidgetId>btn_yes_call_disc</WidgetId>
+          <Name>Yes</Name>
+          <Type>Button</Type>
+          <Options>size=2</Options>
+        </Widget>
+        <Widget>
+          <WidgetId>btn_no_call_disc</WidgetId>
+          <Name>No</Name>
+          <Type>Button</Type>
+          <Options>size=2</Options>
+        </Widget>
+      </Row>
+      <Options>hideRowNames=1</Options>
+    </Page>
+  </Panel>
+</Extensions>
